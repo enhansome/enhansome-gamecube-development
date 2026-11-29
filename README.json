@@ -19,7 +19,7 @@
             "open_issues": 129,
             "owner": "emukidid",
             "repo": "swiss-gc",
-            "stars": 1687,
+            "stars": 1688,
             "topics": []
           },
           "first_seen": "2026-08-28T21:31:02.117Z"
@@ -40,7 +40,7 @@
             "open_issues": 99,
             "owner": "encounter",
             "repo": "objdiff",
-            "stars": 627,
+            "stars": 628,
             "topics": [
               "asm",
               "assembly",
@@ -167,7 +167,7 @@
                     "open_issues": 27,
                     "owner": "doldecomp",
                     "repo": "melee",
-                    "stars": 2481,
+                    "stars": 2483,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:31:02.117Z"
@@ -206,10 +206,10 @@
                     "language": "C",
                     "license": "CC0-1.0",
                     "last_commit": "2026-11-07T21:23:58Z",
-                    "open_issues": 5,
+                    "open_issues": 4,
                     "owner": "ACreTeam",
                     "repo": "ac-decomp",
-                    "stars": 1450,
+                    "stars": 1451,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:31:02.117Z"
@@ -226,11 +226,11 @@
                     "id": 689343905,
                     "language": "C++",
                     "license": "CC0-1.0",
-                    "last_commit": "2026-11-07T20:10:47Z",
+                    "last_commit": "2026-11-29T04:02:37Z",
                     "open_issues": 184,
                     "owner": "zeldaret",
                     "repo": "tww",
-                    "stars": 1188,
+                    "stars": 1187,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:31:02.117Z"
@@ -294,7 +294,7 @@
                     "id": 367915061,
                     "language": "C++",
                     "license": "CC0-1.0",
-                    "last_commit": "2026-11-27T18:14:05Z",
+                    "last_commit": "2026-11-29T19:17:22Z",
                     "open_issues": 5,
                     "owner": "doldecomp",
                     "repo": "sms",
@@ -319,7 +319,7 @@
                     "open_issues": 3,
                     "owner": "projectPiki",
                     "repo": "pikmin",
-                    "stars": 336,
+                    "stars": 337,
                     "topics": [
                       "cpp",
                       "decompilation",
@@ -372,7 +372,7 @@
                     "language": "C++",
                     "license": "CC0-1.0",
                     "last_commit": "2026-11-15T20:02:24Z",
-                    "open_issues": 13,
+                    "open_issues": 14,
                     "owner": "doldecomp",
                     "repo": "mkdd",
                     "stars": 222,
@@ -925,7 +925,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T19:06:25.721Z",
+    "last_updated": "2026-11-29T19:31:26.913Z",
     "original_repository_info": {
       "archived": false,
       "description": "WIP: A curated list of Nintendo GameCube development resources including toolchains, documentation, emulators, example code, and more",
