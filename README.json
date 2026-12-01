@@ -15,7 +15,7 @@
             "id": 37768198,
             "language": "C",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-27T02:40:12Z",
+            "last_commit": "2026-11-30T22:52:14Z",
             "open_issues": 129,
             "owner": "emukidid",
             "repo": "swiss-gc",
@@ -37,7 +37,7 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-10-19T20:15:52Z",
-            "open_issues": 99,
+            "open_issues": 101,
             "owner": "encounter",
             "repo": "objdiff",
             "stars": 628,
@@ -76,7 +76,7 @@
             "open_issues": 34,
             "owner": "encounter",
             "repo": "decomp-toolkit",
-            "stars": 340,
+            "stars": 342,
             "topics": [
               "codewarrior",
               "decompilation",
@@ -188,7 +188,7 @@
                     "open_issues": 42,
                     "owner": "zeldaret",
                     "repo": "tp",
-                    "stars": 2154,
+                    "stars": 2155,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:31:02.117Z"
@@ -209,7 +209,7 @@
                     "open_issues": 4,
                     "owner": "ACreTeam",
                     "repo": "ac-decomp",
-                    "stars": 1451,
+                    "stars": 1452,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:31:02.117Z"
@@ -272,7 +272,7 @@
                     "open_issues": 4,
                     "owner": "projectPiki",
                     "repo": "pikmin2",
-                    "stars": 395,
+                    "stars": 396,
                     "topics": [
                       "cpp",
                       "decompilation",
@@ -298,7 +298,7 @@
                     "open_issues": 5,
                     "owner": "doldecomp",
                     "repo": "sms",
-                    "stars": 391,
+                    "stars": 392,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:31:02.117Z"
@@ -375,7 +375,7 @@
                     "open_issues": 14,
                     "owner": "doldecomp",
                     "repo": "mkdd",
-                    "stars": 222,
+                    "stars": 224,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:31:02.117Z"
@@ -396,7 +396,7 @@
                     "open_issues": 9,
                     "owner": "bfbbdecomp",
                     "repo": "bfbb",
-                    "stars": 197,
+                    "stars": 198,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:31:02.117Z"
@@ -417,7 +417,7 @@
                     "open_issues": 0,
                     "owner": "doldecomp",
                     "repo": "ttyd",
-                    "stars": 156,
+                    "stars": 157,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:31:02.117Z"
@@ -925,7 +925,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T19:31:26.913Z",
+    "last_updated": "2026-12-01T00:19:14.336Z",
     "original_repository_info": {
       "archived": false,
       "description": "WIP: A curated list of Nintendo GameCube development resources including toolchains, documentation, emulators, example code, and more",
